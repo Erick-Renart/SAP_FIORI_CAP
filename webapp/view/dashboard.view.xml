@@ -1,0 +1,52 @@
+<mvc:View
+    controllerName="app104.controller.home_view_104"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt"
+>
+    <Page
+        id="page2"
+        title="{i18n>title}"
+    >
+        <tnt:ToolHeader id="_IDGenToolHeader2">
+            <Button
+                id="_IDGenButton3"
+                icon="sap-icon://menu2"
+                type="Transparent"
+            />
+            <ToolbarSpacer id="_IDGenToolbarSpacer3" />
+            <Text
+                id="_IDGenText5"
+                text="Login Page"
+            />
+            <ToolbarSpacer id="_IDGenToolbarSpacer4" />
+            <Button
+                id="profile_button"
+                text="Hi, {oUserModel>/username}"
+                type="Transparent"
+                press=".profile_dropdown"
+            />
+        </tnt:ToolHeader>
+
+        <List id="_IDGenList1" items="{/Products}">
+            <StandardListItem id="_IDGenStandardListItem" type="Active" title="{ProductName}"></StandardListItem>
+        </List>
+
+        <footer>
+            <Bar id="_IDGenBar1">
+                <contentLeft>
+                    <Text
+                        id="_IDGenText6"
+                        text="copyright@Jinoy"
+                    />
+                </contentLeft>
+                <contentRight>
+                    <Text
+                        id="_IDGenText7"
+                        text="C S Psyco"
+                    />
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

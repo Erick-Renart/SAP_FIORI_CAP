@@ -1,0 +1,125 @@
+{
+  "_version": "1.82.0",
+  "sap.app": {
+    "id": "app104",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.20.4",
+      "toolsId": "afe6aa09-4d08-4bc5-bfee-d7af7c34850e"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "v3/northwind/northwind.svc/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.145.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "app104.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "app104.view",
+        "async": true,
+        "viewPath": "app104.view"
+      },
+      "routes": [
+        {
+          "name": "Routehome_view_104",
+          "pattern": ":?query:",
+          "target": [
+            "Targethome_view_104"
+          ]
+        },
+        {
+          "name": "Routedashboard",
+          "pattern": "list/{name}/{pass}",
+          "target": [
+            "Targetdashboard"
+          ]
+        }
+      ],
+      "targets": {
+        "Targethome_view_104": {
+          "id": "home_view_104",
+          "name": "home_view_104"
+        },
+        "Targetdashboard": {
+          "id": "dashboard",
+          "name": "dashboard"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "app104.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

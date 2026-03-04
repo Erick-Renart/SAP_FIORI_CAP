@@ -1,0 +1,88 @@
+<mvc:View
+    controllerName="app104.controller.home_view_104"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt"
+>
+    <Page
+        id="page"
+        title="{i18n>title}"
+    >
+        <tnt:ToolHeader id="_IDGenToolHeader">
+            <Button
+                id="_IDGenButton1"
+                icon="sap-icon://menu2"
+                type="Transparent"
+            />
+            <ToolbarSpacer id="_IDGenToolbarSpacer1" />
+            <Text
+                id="_IDGenText2"
+                text="Login Page"
+            />
+            <ToolbarSpacer id="_IDGenToolbarSpacer2" />
+            <Button
+                id="_IDGenButton2"
+                text="Hi, Admin"
+                type="Transparent"
+            />
+        </tnt:ToolHeader>
+        <content>
+            <VBox
+                id="_IDGenVBox"
+                class="custform"
+                fitContainer="true"
+            >
+                <form:SimpleForm
+                    id="_IDGenSimpleForm"
+                    title="Login"
+                    editable="true"
+                    layout="ResponsiveGridLayout"
+                    xmlns:form="sap.ui.layout.form"
+                >
+                    <Label
+                        id="_IDGenLabel1"
+                        text="Username :"
+                    />
+                    <Input
+                        id="input1"
+                        xmlns="sap.m"
+                        placeholder="Enter Your User Name"
+                    />
+                    <Label
+                        id="_IDGenLabel2"
+                        text="Password :"
+                    />
+                    <Input
+                        id="input2"
+                        type="Password"
+                        tooltip="password field"
+                        xmlns="sap.m"
+                        placeholder="Enter Your User Password"
+                    />
+                    <Button
+                        id="_IDGenButton"
+                        text="Login"
+                        type="Emphasized"
+                        press="loginButton()"
+                    />
+                </form:SimpleForm>
+            </VBox>
+        </content>
+        <footer>
+            <Bar id="_IDGenBar">
+                <contentLeft>
+                    <Text
+                        id="_IDGenText3"
+                        text="copyright@Jinoy"
+                    />
+                </contentLeft>
+                <contentRight>
+                    <Text
+                        id="_IDGenText4"
+                        text="C S Psyco"
+                    />
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>
